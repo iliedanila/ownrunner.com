@@ -1,0 +1,15 @@
+{
+  "actionsRunnerVersion": "2.339.0",
+  "builtAt": "2026-12-12T19:42:37Z",
+  "imageVersion": "2026.12.12",
+  "kernelBytes": 18883072,
+  "kernelSHA256": "dece388830720fe8bddb41552fff5f486240aeece5acc0aebc1812761e3e3f66",
+  "kernelURL": "https://github.com/iliedanila/ownrunner.com/releases/download/linux-image-2026.12.12/vmlinuz",
+  "kernelVersion": "kata-4.3.1 (vmlinux-6.18.56-208)",
+  "rootfsArchiveBytes": 827604019,
+  "rootfsArchiveSHA256": "d69fa5d6acef4b3cab4611c55c83dd6fbc86b96fe2f2602c297c79cb1dc19641",
+  "rootfsArchiveURL": "https://github.com/iliedanila/ownrunner.com/releases/download/linux-image-2026.12.12/rootfs.img.gz",
+  "rootfsLogicalBytes": 17179869184,
+  "rootfsSHA256": "95e33de83d9ae30e750abd49a6d770420fa8a2d073abc26b61443f84c3192987",
+  "ubuntuVersion": "24.04"
+}
