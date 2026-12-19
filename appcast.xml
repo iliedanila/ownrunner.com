@@ -9,7 +9,16 @@
             <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <sparkle:releaseNotesLink>https://ownrunner.com/OwnRunner-0.1.7.md</sparkle:releaseNotesLink>
+            <description sparkle:format="markdown"><![CDATA[## What's new in OwnRunner 0.1.7
+
+- **New app and menu bar icons:** Updated to the Obsidian Ceramic checks app icon and a monochrome checks menu bar icon.
+- **Repositories & GitHub accounts:** Moved GitHub account connection and repository access management into the Repositories tab, with automatic refresh and live repository verification in Add Repository.
+- **Streamlined Machine tab & menu bar popover:** Simplified the Machine tab around Mac settings and streamlined the menu bar popover footer to Open OwnRunner, Machine, and Quit.
+- **Hardware-aware defaults & Launch at Login:** Automatically sizes Linux VM memory, concurrency, and cache limits to your Mac's hardware and adds a Launch at Login toggle.
+- **Local CLI model & reasoning effort selection:** Choose the model and reasoning effort for built-in pull-request reviews using your local `agy`, `claude`, or `codex` CLI subscriptions.
+- **14-day free trial & license sign-in:** Adds a 14-day local free trial and account sign-in for OwnRunner licenses.
+- **Clearer repository status badges:** Distinguishes repositories without workflow files (**No Workflows**) from configured repositories (**Ready**).
+]]></description>
             <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.7/OwnRunner-0.1.7.dmg" length="5845681" type="application/octet-stream" sparkle:edSignature="7McLA1C9mSW5xez+6D4kjoRNhSxHC4VMS7aOuLxdJ2kFFXJCHIQNGN/wpfTuBQxKiUHV6e6lyQtTTlHe3WvuAA=="/>
         </item>
     </channel>
