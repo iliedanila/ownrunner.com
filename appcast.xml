@@ -3,23 +3,19 @@
     <channel>
         <title>OwnRunner</title>
         <item>
-            <title>0.1.7</title>
-            <pubDate>Sat, 19 Dec 2026 17:30:52 +0200</pubDate>
-            <sparkle:version>0.1.7</sparkle:version>
-            <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+            <title>0.1.8</title>
+            <pubDate>Sat, 19 Dec 2026 22:45:00 +0200</pubDate>
+            <sparkle:version>0.1.8</sparkle:version>
+            <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new in OwnRunner 0.1.7
+            <description sparkle:format="markdown"><![CDATA[## What's new in OwnRunner 0.1.8
 
-- **New app and menu bar icons:** Updated to the Obsidian Ceramic checks app icon and a monochrome checks menu bar icon.
-- **Repositories & GitHub accounts:** Moved GitHub account connection and repository access management into the Repositories tab, with automatic refresh and live repository verification in Add Repository.
-- **Streamlined Machine tab & menu bar popover:** Simplified the Machine tab around Mac settings and streamlined the menu bar popover footer to Open OwnRunner, Machine, and Quit.
-- **Hardware-aware defaults & Launch at Login:** Automatically sizes Linux VM memory, concurrency, and cache limits to your Mac's hardware and adds a Launch at Login toggle.
-- **Local CLI model & reasoning effort selection:** Choose the model and reasoning effort for built-in pull-request reviews using your local `agy`, `claude`, or `codex` CLI subscriptions.
-- **14-day free trial & license sign-in:** Adds a 14-day local free trial and account sign-in for OwnRunner licenses.
-- **Clearer repository status badges:** Distinguishes repositories without workflow files (**No Workflows**) from configured repositories (**Ready**).
+- **Launch at Login enabled by default:** OwnRunner now registers to start quietly in your menu bar when you sign in to macOS, and can be turned off anytime under **Machine → Power & App**.
+- **Automatic 30-minute online license verification:** Licensed Macs now verify automatically on app launch, on wake from sleep, and every 30 minutes, with no offline grace period beyond the 30-minute check-in window.
+- **Seamless pause and auto-resume:** Online Macs renew quietly before the 30-minute window expires; if the license server cannot be reached beyond 30 minutes, OwnRunner pauses builds and reviews and resumes automatically once connectivity returns.
 ]]></description>
-            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.7/OwnRunner-0.1.7.dmg" length="5845681" type="application/octet-stream" sparkle:edSignature="7McLA1C9mSW5xez+6D4kjoRNhSxHC4VMS7aOuLxdJ2kFFXJCHIQNGN/wpfTuBQxKiUHV6e6lyQtTTlHe3WvuAA=="/>
+            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.8/OwnRunner-0.1.8.dmg" length="5851833" type="application/octet-stream" sparkle:edSignature="a9L8k2ziBPOw34HEy6n1myDebM1fcfRNWCcHG2sLrs0FiDMu8idpskeJUjs65QA/+0aA3Y4aAT+wd5KCTMvJCA=="/>
         </item>
     </channel>
 </rss>
