@@ -603,13 +603,6 @@ h2 {
 }
 .price-includes li { list-style: none; }
 
-/* Status note beneath the pricing CTA until live Stripe checkout opens. */
-.price-mode {
-  margin-top: 0.7rem;
-  font-size: 0.84rem;
-  color: var(--ink-soft);
-}
-
 .price-trial { margin-top: 0.8rem; font-size: 0.9rem; }
 .price-trial a { color: var(--blue-deep); }
 .price-checkout { margin-top: 1rem; font-size: 0.8rem; color: var(--ink-soft); }
