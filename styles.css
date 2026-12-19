@@ -1,6 +1,6 @@
 /* OwnRunner — ownrunner.com
    Palette and geometry derive from OwnRunner's Silicon Workbench UI
-   (OwnRunnerTheme.swift) and Pipeline Merge app icon:
+   (OwnRunnerTheme.swift) and Obsidian Ceramic checks app icon:
    Daylight Porcelain light surfaces, Graphite Studio dark surfaces,
    Linux cobalt blue, Mac violet, AI review teal, and emerald status accents. */
 
@@ -132,7 +132,7 @@ h2 {
   letter-spacing: -0.014em;
   text-decoration: none;
 }
-.brand svg { display: block; }
+.brand svg, .brand img { display: block; flex: none; }
 
 .topnav { display: flex; gap: 1.35rem; margin-left: auto; align-items: center; }
 .topnav a {
@@ -232,7 +232,7 @@ h2 {
   color: var(--ink-soft);
 }
 
-/* Pipeline Merge emblem resting on the Porcelain / Graphite seam */
+/* Obsidian Ceramic checks emblem resting on the Porcelain / Graphite seam */
 .hero-seam {
   position: absolute;
   left: 44%;
