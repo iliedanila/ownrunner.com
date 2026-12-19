@@ -3,13 +3,13 @@
     <channel>
         <title>OwnRunner</title>
         <item>
-            <title>0.1.5</title>
-            <pubDate>Fri, 18 Dec 2026 16:29:44 +0200</pubDate>
-            <sparkle:version>0.1.5</sparkle:version>
-            <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+            <title>0.1.6</title>
+            <pubDate>Sat, 19 Dec 2026 07:35:23 +0200</pubDate>
+            <sparkle:version>0.1.6</sparkle:version>
+            <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.5/OwnRunner-0.1.5.dmg" length="5179117" type="application/octet-stream" sparkle:edSignature="t48B1wiBgKuwPbeWqD4hm/tvA8QUqiXmose9FuoQsz6rQZarsax75mus38YnI6amFwCDo7CBzMsGuveR9EtkDA=="/>
+            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.6/OwnRunner-0.1.6.dmg" length="5281718" type="application/octet-stream" sparkle:edSignature="5V0nz007xgdRRFsazPoh4kZwVOa8ZSFdHFksJLby7vzsTK/Cs3MSXZ0MNGBo6Qp7iHe+NGzsboMruEAsCazCDQ=="/>
         </item>
     </channel>
 </rss>
