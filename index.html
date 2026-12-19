@@ -293,7 +293,7 @@
       </details>
       <details>
         <summary>Does OwnRunner phone home or collect telemetry?</summary>
-        <p>No telemetry, no analytics, and your source code, build logs, and GitHub App private keys stay on your Mac. OwnRunner makes only the network requests required to work: connecting to GitHub for the accounts and repositories you authorize, checking ownrunner.com for app updates and Linux VM images (downloading releases from GitHub), and — once licensed — checking in weekly with license.ownrunner.com to keep one Mac active per seat. A licensed Mac works up to 14 days offline before pausing until one check-in succeeds.</p>
+        <p>No telemetry, no analytics, and your source code, build logs, and GitHub App private keys stay on your Mac. OwnRunner makes only the network requests required to work: connecting to GitHub for the accounts and repositories you authorize, checking ownrunner.com for app updates and Linux VM images (downloading releases from GitHub), and — once licensed — checking in with license.ownrunner.com on launch, on wake from sleep, and every 30 minutes to keep one Mac active per seat. OwnRunner requires an internet connection to run GitHub Actions and verify an active license; there is no offline grace period beyond the 30-minute check-in window, so execution pauses if the license server cannot be reached and resumes automatically once connected.</p>
       </details>
       <details>
         <summary>What is your refund policy?</summary>
