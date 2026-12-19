@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="squircle">
+      <path d="M256 12 C 436 12 500 76 500 256 C 500 436 436 500 256 500 C 76 500 12 436 12 256 C 12 76 76 12 256 12 Z"/>
+    </clipPath>
+    <linearGradient id="obsidian" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#2a303b"/>
+      <stop offset="0.45" stop-color="#171b23"/>
+      <stop offset="1" stop-color="#0d1016"/>
+    </linearGradient>
+    <linearGradient id="tray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#29303c"/>
+      <stop offset="1" stop-color="#171b23"/>
+    </linearGradient>
+    <linearGradient id="emerald" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c8d1dc"/>
+      <stop offset="1" stop-color="#94a0b0"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#squircle)">
+    <rect width="512" height="512" fill="url(#obsidian)"/>
+    <rect width="512" height="190" fill="url(#gloss)"/>
+
+    <!-- Inner ceramic tray -->
+    <rect x="82" y="82" width="348" height="348" rx="46" fill="url(#tray)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="5"/>
+
+    <!-- Row 1: Emerald check + long bar -->
+    <circle cx="148" cy="158" r="34" fill="url(#emerald)"/>
+    <path d="M133 158 l11 11 l20 -22" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="206" y="141" width="176" height="34" rx="17" fill="url(#bar)"/>
+
+    <!-- Row 2: Emerald check + shorter bar -->
+    <circle cx="148" cy="256" r="34" fill="url(#emerald)"/>
+    <path d="M133 256 l11 11 l20 -22" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="206" y="239" width="136" height="34" rx="17" fill="url(#bar)"/>
+
+    <!-- Row 3: Cobalt progress arc + medium bar -->
+    <circle cx="148" cy="354" r="28" fill="#13171f" stroke="#364050" stroke-width="9"/>
+    <path d="M148 326 A28 28 0 0 1 176 354" fill="none" stroke="#3b82f6" stroke-width="11" stroke-linecap="round"/>
+    <rect x="206" y="337" width="156" height="34" rx="17" fill="url(#bar)"/>
+  </g>
+
+  <path d="M256 12 C 436 12 500 76 500 256 C 500 436 436 500 256 500 C 76 500 12 436 12 256 C 12 76 76 12 256 12 Z"
+        fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="4"/>
+</svg>

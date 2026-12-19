@@ -3,25 +3,323 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OwnRunner</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      max-width: 640px;
-      margin: 72px auto;
-      padding: 0 24px;
-      line-height: 1.6;
-      color: #1c1917;
-      background: #fafaf9;
-    }
-    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
-    p { color: #44403c; }
-    a { color: #1d4ed8; }
-  </style>
+  <title>OwnRunner — local GitHub Actions CI &amp; code review for macOS</title>
+  <meta name="description" content="OwnRunner is a native Apple Silicon macOS app that runs ephemeral Ubuntu Linux VMs with Docker, native Mac and iOS builds with Xcode, and sandboxed AI pull-request reviews using your own subscriptions. One-time purchase.">
+  <meta property="og:title" content="OwnRunner — local GitHub Actions CI &amp; code review for macOS">
+  <meta property="og:description" content="Ephemeral Ubuntu Linux VMs with Docker, native Mac &amp; iOS Xcode builds, and local sandboxed AI code review on Apple Silicon. One-time purchase, zero telemetry.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://ownrunner.com/assets/og-image.png">
+  <meta property="og:url" content="https://ownrunner.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#111318">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>OwnRunner</h1>
-  <p>OwnRunner is a macOS menu bar app that runs GitHub Actions Linux containers, native Mac and iOS builds, and pull-request code reviews locally on Apple Silicon Macs.</p>
-  <p>Signed installer releases and prebuilt Linux VM images are published on <a href="https://github.com/iliedanila/ownrunner.com/releases">GitHub Releases</a>. Automatic app updates use the <a href="/appcast.xml">Sparkle update feed</a>.</p>
+
+<header class="topbar">
+  <a class="brand" href="./">
+    <img src="assets/icon.png" width="24" height="24" alt="" aria-hidden="true">
+    OwnRunner
+  </a>
+  <nav class="topnav" aria-label="Site">
+    <a href="#features">Features</a>
+    <a href="#workflows">Workflows</a>
+    <a href="#safety">Safety</a>
+    <a href="#faq">FAQ</a>
+    <a class="nav-keep" href="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.6/OwnRunner-0.1.6.dmg">Download</a>
+    <a class="nav-keep" href="#pricing">Pricing</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ hero ============ -->
+<section class="hero">
+  <div class="hero-porcelain">
+    <p class="eyebrow">Native · macOS 15 or later · Apple Silicon</p>
+    <h1>Run GitHub Actions on your Apple&nbsp;Silicon Mac.</h1>
+    <p class="hero-sub">
+      OwnRunner is a native macOS menu bar app that runs ephemeral Ubuntu Linux
+      VMs with Docker, native Mac and iOS builds on your installed Xcode, and
+      read-only AI pull-request code reviews using your existing CLI subscriptions.
+    </p>
+    <div class="hero-ctas">
+      <a class="btn btn--primary" href="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.6/OwnRunner-0.1.6.dmg">Download free 14-day trial</a>
+      <a class="btn btn--ghost" href="#pricing">€49 EUR once — see pricing</a>
+    </div>
+    <p class="hero-fine">14-day free trial, full app · One-time purchase · No subscription</p>
+  </div>
+
+  <div class="hero-studio">
+    <div class="showcase" aria-label="OwnRunner companion window previews in Light and Dark themes">
+      <input class="showcase-input" type="radio" name="ownrunner-theme" id="theme-light" checked>
+      <input class="showcase-input" type="radio" name="ownrunner-theme" id="theme-dark">
+
+      <div class="showcase-controls">
+        <div class="showcase-toggle" role="group" aria-label="App theme preview">
+          <label class="showcase-pill" for="theme-light">
+            <span class="swatch swatch--light" aria-hidden="true"></span>
+            Light
+          </label>
+          <label class="showcase-pill" for="theme-dark">
+            <span class="swatch swatch--dark" aria-hidden="true"></span>
+            Dark
+          </label>
+        </div>
+      </div>
+
+      <div class="showcase-stage">
+        <figure class="showcase-frame showcase-frame--light">
+          <img src="assets/ownrunner-light.png" width="2400" height="1500" alt="OwnRunner in Light theme showing the frosted sidebar with Listening status and Apple Silicon slot gauges, open pull requests across three repositories, Docker Ubuntu 24.04 VM and native macOS Xcode checks, and Claude and Codex code reviews">
+        </figure>
+        <figure class="showcase-frame showcase-frame--dark">
+          <img src="assets/ownrunner-dark.png" width="2400" height="1500" alt="OwnRunner in Dark theme showing the Graphite Studio workspace, Listening status, open pull requests, ephemeral Linux VM and native macOS CI builds, and local Claude and Codex pull-request reviews">
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-seam" aria-hidden="true">
+    <svg width="30" height="30" viewBox="0 0 28 28" fill="none">
+      <circle cx="7.5" cy="7" r="2.8" fill="#10B981"/>
+      <path d="M6.3 7 l0.9 0.9 l1.6 -1.7" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="12.5" y="5.6" width="11.5" height="2.8" rx="1.4" fill="#CBD5E1"/>
+
+      <circle cx="7.5" cy="14" r="2.8" fill="#10B981"/>
+      <path d="M6.3 14 l0.9 0.9 l1.6 -1.7" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="12.5" y="12.6" width="8.5" height="2.8" rx="1.4" fill="#CBD5E1"/>
+
+      <circle cx="7.5" cy="21" r="2.4" stroke="#475569" stroke-width="1.2"/>
+      <path d="M7.5 18.6 A2.4 2.4 0 0 1 9.9 21" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round"/>
+      <rect x="12.5" y="19.6" width="10" height="2.8" rx="1.4" fill="#CBD5E1"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ features ============ -->
+<section class="band" id="features">
+  <div class="band-inner">
+    <p class="eyebrow">What’s included</p>
+    <h2>Linux VMs, Mac builds, and code reviews in one app.</h2>
+    <p class="lede">Connect a private GitHub App in minutes, keep your existing GitHub Actions workflows, and run builds and reviews directly on Apple Silicon.</p>
+
+    <div class="grid">
+      <div class="card">
+        <span class="glyph glyph--linux">linux vm</span>
+        <h3>Ephemeral ARM64 Ubuntu VMs</h3>
+        <p>Every Linux job boots a fresh Ubuntu 24.04 VM via Apple Virtualization.framework from an APFS clone, then exits and returns 100% of VM RAM when idle. Ships with Docker (overlay2), Buildx, Compose, Node 22, Chromium/Playwright libraries, and optional Rosetta for linux/amd64 containers.</p>
+      </div>
+      <div class="card">
+        <span class="glyph glyph--mac">macos + ios</span>
+        <h3>Native host Xcode builds</h3>
+        <p>Run macOS and iOS workflows directly on your Mac’s installed Xcode with zero extra OS image overhead. Each job runs in a fresh scratch workspace with isolated DerivedData, Swift package caches, and a temporary job keychain.</p>
+      </div>
+      <div class="card">
+        <span class="glyph glyph--review">ai review</span>
+        <h3>Built-in pull-request reviews</h3>
+        <p>Review non-fork pull requests with no extra workflow YAML, using the local AI CLIs already installed on your Mac — Antigravity (<code>agy</code>), Claude Code (<code>claude</code>), or Codex (<code>codex</code>) — with configurable model and reasoning effort. Runs in read-only macOS sandboxes and posts native GitHub Check Runs.</p>
+      </div>
+      <div class="card">
+        <span class="glyph glyph--neutral">github app</span>
+        <h3>Multi-account &amp; organization ready</h3>
+        <p>Connect personal accounts and GitHub organizations using official GitHub Actions Runner Scale Set polling over outbound HTTPS. No inbound ports, no webhooks to expose, and private keys stay in your Mac’s device-only Keychain.</p>
+      </div>
+      <div class="card">
+        <span class="glyph glyph--linux">build caches</span>
+        <h3>Persistent build caches &amp; local proxy</h3>
+        <p>Trusted repositories reuse sparse ext4 cache disks across ephemeral Linux VMs alongside a local OCI container and npm pull-through cache proxy, pruned automatically within a configurable limit (20–50 GB by default depending on Mac memory, tunable from 10–100 GB).</p>
+      </div>
+      <div class="card">
+        <span class="glyph glyph--emerald">laptop safe</span>
+        <h3>Built for laptops and desktops</h3>
+        <p>Automatically pauses new jobs on battery power (with a one-click session override), drains active jobs cleanly on sleep or lid close, pauses below 10 GB free disk space, and holds 0 MB of VM RAM between builds.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ workflows ============ -->
+<section class="band band--graphite" id="workflows">
+  <div class="band-inner">
+    <p class="eyebrow">Existing workflows</p>
+    <h2>Keep your GitHub Actions workflows.</h2>
+    <p class="lede">
+      OwnRunner registers ephemeral GitHub Actions runners via Runner Scale Sets
+      and opens a one-click pull request that switches static <code>runs-on</code> labels
+      to repository variables. Your secrets, OIDC tokens, job matrices, and GitHub logs
+      stay untouched — and you choose what happens when your Mac is offline.
+    </p>
+
+    <div class="diffwin" role="img" aria-label="One-click GitHub Actions workflow diff switching ubuntu-latest and macos-15 to OwnRunner repository variables">
+      <div class="diffwin-bar" aria-hidden="true">
+        <span class="diffwin-file">.github/workflows/ci.yml</span>
+        <span class="diffwin-badge">1-click onboarding PR</span>
+      </div>
+      <div class="diffwin-body">
+        <code class="diff-line diff-line--ctx">  linux-docker-tests:</code>
+        <code class="diff-line diff-line--del">-   runs-on: ubuntu-latest</code>
+        <code class="diff-line diff-line--add">+   runs-on: ${{ vars.OWNRUNNER_LINUX_RUNNER || 'ownrunner-linux' }}</code>
+        <code class="diff-line diff-line--ctx"> </code>
+        <code class="diff-line diff-line--ctx">  macos-xcode-tests:</code>
+        <code class="diff-line diff-line--del">-   runs-on: macos-15</code>
+        <code class="diff-line diff-line--add">+   runs-on: ${{ vars.OWNRUNNER_MACOS_RUNNER || 'ownrunner-macos' }}</code>
+      </div>
+    </div>
+
+    <ul class="fallback-list" aria-label="Configurable offline fallback targets">
+      <li><strong>Local queue</strong>Wait for your Mac to come back online without spilling onto paid cloud minutes.</li>
+      <li><strong>Named runner</strong>Route jobs to another self-hosted machine (such as a home Linux server) while you’re away.</li>
+      <li><strong>GitHub-hosted cloud</strong>Fall back automatically to standard GitHub-hosted runners when your Mac is offline.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ safety ============ -->
+<section class="band band--tint" id="safety">
+  <div class="band-inner">
+    <p class="eyebrow">Safety &amp; isolation</p>
+    <h2>Clear boundaries for untrusted code.</h2>
+    <p class="lede">Four rules OwnRunner enforces before a build or code review runs — especially on public repositories.</p>
+
+    <ul class="covenant">
+      <li>
+        <span class="tick" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <span><strong>Fork pull requests never touch host Xcode or AI CLIs.</strong> Native macOS/iOS builds and local AI code reviews run only on your own branches and non-fork pull requests. Fork pull requests and <code>pull_request_target</code> runs are checked live against GitHub’s API and blocked fail-closed.</span>
+      </li>
+      <li>
+        <span class="tick" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <span><strong>GitHub keys stay off every runner.</strong> Your GitHub App private key lives in macOS device-only Keychain on the host and never enters a Linux VM or review sandbox. Linux VMs receive only single-use runner tokens, and AI review sandboxes run read-only with GitHub and cloud credentials stripped.</span>
+      </li>
+      <li>
+        <span class="tick" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <span><strong>Untrusted runs never share caches.</strong> Persistent Linux cache disks are scoped by repository and trust boundary, and omitted completely for untrusted fork runs.</span>
+      </li>
+      <li>
+        <span class="tick" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <span><strong>Verified downloads, zero telemetry.</strong> OwnRunner is Developer ID signed and Apple notarized. The prebuilt Ubuntu 24.04 VM image downloads over strict HTTPS and verifies SHA-256 checksums before installation.</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ specs ============ -->
+<section class="band band--studio" id="specs">
+  <div class="band-inner">
+    <p class="eyebrow">Under the hood</p>
+    <h2>Ready to build without Docker Desktop.</h2>
+    <p class="lede">Click Download once during setup to fetch the verified Linux VM image (~850 MB compressed, ~2.2 GB sparse on APFS). No Homebrew or Terminal setup required.</p>
+
+    <div class="specs">
+      <div class="specrow"><span class="specbadge">Ubuntu 24.04</span><span class="specdesc">ARM64 LTS rootfs (16 GB sparse)</span></div>
+      <div class="specrow"><span class="specbadge">Linux 6.18</span><span class="specdesc">Kata kernel (<code>arm64.nosme</code>)</span></div>
+      <div class="specrow"><span class="specbadge">Docker</span><span class="specdesc"><code>dockerd</code> (<code>overlay2</code>), Buildx, Compose</span></div>
+      <div class="specrow"><span class="specbadge">Rosetta</span><span class="specdesc">Optional <code>linux/amd64</code> containers</span></div>
+      <div class="specrow"><span class="specbadge">Node.js 22</span><span class="specdesc">LTS runtime + Corepack</span></div>
+      <div class="specrow"><span class="specbadge">Chromium</span><span class="specdesc">ARM64 Chrome + Playwright libs</span></div>
+      <div class="specrow"><span class="specbadge">Python 3</span><span class="specdesc">Python 3, <code>build-essential</code>, <code>gh</code></span></div>
+      <div class="specrow"><span class="specbadge">Actions</span><span class="specdesc">GitHub Actions Runner v2.339.0</span></div>
+      <div class="specrow"><span class="specbadge">5.3 MB</span><span class="specdesc">Signed, notarized <code>.dmg</code> installer</span></div>
+      <div class="specrow"><span class="specbadge">~850 MB</span><span class="specdesc">Initial verified Linux VM download</span></div>
+      <div class="specrow"><span class="specbadge">0 MB RAM</span><span class="specdesc">VM memory held while idle</span></div>
+      <div class="specrow"><span class="specbadge">0 ports</span><span class="specdesc">Outbound HTTPS (443) only</span></div>
+    </div>
+
+    <p class="specs-note">Automatic app updates are delivered over HTTPS via signed Sparkle 2 feeds and installed only with your consent.</p>
+  </div>
+</section>
+
+<!-- ============ pricing ============ -->
+<section class="band" id="pricing">
+  <div class="band-inner">
+    <p class="eyebrow" style="text-align:center">Pricing</p>
+    <h2 style="text-align:center">€49 once. No subscription.</h2>
+
+    <div class="price-card">
+      <p class="price-figure"><sup>€</sup>49</p>
+      <span class="price-unit">EUR · One-time purchase · plus tax where applicable</span>
+      <ul class="price-includes">
+        <li>Signed and notarized Apple Silicon macOS app</li>
+        <li>Active on one Mac at a time — moves with you self-serve</li>
+        <li>Every update included, no subscription</li>
+        <li>14-day refunds, no interrogation</li>
+      </ul>
+      <!-- Go-live swap: replace href with https://buy.stripe.com/... and label with "Buy OwnRunner — €49", remove .price-mode, and add <p class="price-trial">or <a href="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.6/OwnRunner-0.1.6.dmg">download the free 14-day trial</a></p> -->
+      <a class="btn btn--primary" href="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.6/OwnRunner-0.1.6.dmg">Download free 14-day trial</a>
+      <p class="price-mode">Online checkout through Stripe is opening soon — try the full app free for 14 days in the meantime.</p>
+      <p class="price-checkout">Checkout is processed by Stripe as merchant of record — card, Apple&nbsp;Pay, Google&nbsp;Pay, or Link, with VAT, sales tax, and receipts handled.</p>
+    </div>
+
+    <p class="price-req">Requires macOS 15 (Sequoia) or later · Apple Silicon (M1 or newer)</p>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="band band--tint" id="faq">
+  <div class="band-inner">
+    <p class="eyebrow">FAQ</p>
+    <h2>Fair questions.</h2>
+
+    <div class="faq">
+      <details>
+        <summary>What Mac and macOS version do I need?</summary>
+        <p>Apple Silicon (M1 or newer) running macOS 15 (Sequoia) or later. There is no Intel build. Native macOS and iOS workflows require Xcode installed on your Mac; Linux CI workflows need only OwnRunner.</p>
+      </details>
+      <details>
+        <summary>How much disk space and RAM does the Linux VM use?</summary>
+        <p>The one-time Linux build image download is about 850 MB compressed and unpacks sparsely to around 2.2 GB on APFS (16 GB logical ceiling). Each running Linux job boots an ephemeral VM sized to your Mac’s memory and exits when finished, returning 100% of VM RAM to macOS when idle. Persistent build caches stay within a configurable auto-pruned limit (20–50 GB by default depending on Mac memory, tunable from 10–100 GB in Machine settings).</p>
+      </details>
+      <details>
+        <summary>Is it safe to use on public repositories?</summary>
+        <p>Yes, with clear boundaries. Native macOS/iOS host builds and local AI code reviews run only on your own branches and non-fork pull requests — fork pull requests and <code>pull_request_target</code> runs are verified live against GitHub’s API and blocked automatically. Linux jobs run inside isolated ephemeral VMs and skip persistent cache disks on untrusted fork runs. Full macOS Guest VM isolation is not included in this release.</p>
+      </details>
+      <details>
+        <summary>How do AI pull-request code reviews work?</summary>
+        <p>OwnRunner invokes the local AI CLIs already installed on your Mac — Antigravity (<code>agy</code>), Claude Code (<code>claude</code>), or Codex (<code>codex</code>) — using your own existing subscriptions with no extra API billing. Each review runs in a read-only macOS sandbox with GitHub and cloud credentials stripped, validates diff lines on the host, and posts a native GitHub Check Run and inline comments. Outside fork pull requests are blocked.</p>
+      </details>
+      <details>
+        <summary>Do I need Docker Desktop or open firewall ports?</summary>
+        <p>No. Docker (<code>dockerd</code> with <code>overlay2</code>, Buildx, and Compose) runs inside OwnRunner’s ephemeral Linux VMs, so Docker Desktop is not required. OwnRunner connects to GitHub over outbound HTTPS (port 443) using official Runner Scale Set polling — nothing listens on the public internet.</p>
+      </details>
+      <details>
+        <summary>How do the 14-day trial and activation work?</summary>
+        <p>Download OwnRunner and use the full app free for 14 days with no account or card required. After buying, we create an account for your purchase email and send a one-time set-password link from license@ownrunner.com; your Stripe receipt arrives separately. Open OwnRunner and sign in with your email and password — there is no license key to copy. Need a fresh link later? Use “Forgot password?” in the app or write to <a href="mailto:support@ownrunner.com">support@ownrunner.com</a>.</p>
+      </details>
+      <details>
+        <summary>Can I move my license to a new Mac — or run on more than one?</summary>
+        <p>Each license is active on one Mac at a time. Moving is self-serve: install OwnRunner on the new Mac and sign in with your email and password, and the previous Mac steps aside on its next check-in. Buying again with the same email adds another active Mac seat to your account.</p>
+      </details>
+      <details>
+        <summary>Does OwnRunner phone home or collect telemetry?</summary>
+        <p>No telemetry, no analytics, and your source code, build logs, and GitHub App private keys stay on your Mac. OwnRunner makes only the network requests required to work: connecting to GitHub for the accounts and repositories you authorize, checking ownrunner.com for app updates and Linux VM images (downloading releases from GitHub), and — once licensed — checking in weekly with license.ownrunner.com to keep one Mac active per seat. A licensed Mac works up to 14 days offline before pausing until one check-in succeeds.</p>
+      </details>
+      <details>
+        <summary>What is your refund policy?</summary>
+        <p>If OwnRunner isn’t right for your workflow, you can request a full refund within 14 days of purchase — no interrogation. Write to <a href="mailto:support@ownrunner.com">support@ownrunner.com</a> or use the support link on your Stripe receipt. Refunded licenses are automatically deactivated. See the full <a href="refunds.html">refund policy</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <a class="brand" href="./">
+      <img src="assets/icon.png" width="22" height="22" alt="" aria-hidden="true">
+      OwnRunner
+    </a>
+    <div class="footer-links">
+      <a href="mailto:support@ownrunner.com">support@ownrunner.com</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="refunds.html">Refunds</a>
+    </div>
+    <p class="footer-copy">© 2026 Graph Knowledge S.R.L. OwnRunner is a proprietary application. Third-party notices for Sparkle, the Kata Containers Linux kernel, and GitHub Actions Runner are included inside the app.</p>
+  </div>
+</footer>
+
 </body>
 </html>
