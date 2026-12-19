@@ -666,7 +666,7 @@ h2 {
 }
 .footer-copy { font-size: 0.8rem; color: var(--mist-soft); flex-basis: 100%; }
 
-/* ---------- document pages (privacy / terms / refunds) ---------- */
+/* ---------- document pages (privacy / terms) ---------- */
 
 .doc { max-width: 44rem; margin: 0 auto; padding: 3.5rem 1.5rem 5rem; }
 .doc h1 { font-size: 2rem; font-weight: 750; margin-bottom: 0.4rem; }
