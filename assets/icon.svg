@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="squircle">
+      <path d="M256 20 C 430 20 492 82 492 256 C 492 430 430 492 256 492 C 82 492 20 430 20 256 C 20 82 82 20 256 20 Z"/>
+    </clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f9fbfe"/>
+      <stop offset="0.58" stop-color="#e9eff7"/>
+      <stop offset="1" stop-color="#d7e0ec"/>
+    </linearGradient>
+    <linearGradient id="topLane" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2c3a4f"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="botLane" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <radialGradient id="nodeGlow" cx="38%" cy="32%" r="68%">
+      <stop offset="0" stop-color="#a7f3d0"/>
+      <stop offset="0.48" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#059669"/>
+    </radialGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#squircle)">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <rect width="512" height="220" fill="url(#gloss)"/>
+
+    <!-- Lower cobalt lane (Linux VM) -->
+    <path d="M108 338 H168 C210 338 228 256 270 256 H358"
+          fill="none" stroke="url(#botLane)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Upper graphite lane (macOS / AI Review) -->
+    <path d="M108 174 H168 C210 174 228 256 270 256 H358"
+          fill="none" stroke="url(#topLane)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Subtle inner lane highlight -->
+    <path d="M108 164 H168 C206 164 224 246 270 246 H350"
+          fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="6" stroke-linecap="round"/>
+    <path d="M108 328 H168 C202 328 220 264 252 256"
+          fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Emerald runner node -->
+    <circle cx="378" cy="256" r="52" fill="#10b981" fill-opacity="0.22"/>
+    <circle cx="378" cy="256" r="42" fill="url(#nodeGlow)" stroke="#059669" stroke-opacity="0.45" stroke-width="4"/>
+    <ellipse cx="366" cy="240" rx="14" ry="9" fill="#ffffff" fill-opacity="0.52" transform="rotate(-24 366 240)"/>
+  </g>
+
+  <path d="M256 20 C 430 20 492 82 492 256 C 492 430 430 492 256 492 C 82 492 20 430 20 256 C 20 82 82 20 256 20 Z"
+        fill="none" stroke="#94a3b8" stroke-opacity="0.45" stroke-width="4"/>
+</svg>
