@@ -246,9 +246,8 @@
         <li>Every update included, no subscription</li>
         <li>14-day refunds, no interrogation</li>
       </ul>
-      <!-- Go-live swap: replace href with https://buy.stripe.com/... and label with "Buy OwnRunner — €49", remove .price-mode, and add <p class="price-trial">or <a href="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.7/OwnRunner-0.1.7.dmg">download the free 14-day trial</a></p> -->
-      <a class="btn btn--primary" href="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.7/OwnRunner-0.1.7.dmg">Download free 14-day trial</a>
-      <p class="price-mode">Online checkout through Stripe is opening soon — try the full app free for 14 days in the meantime.</p>
+      <a class="btn btn--primary" href="https://buy.stripe.com/00wdRb7VK2i35S6a6O1Jm00" rel="noopener">Buy OwnRunner — €49</a>
+      <p class="price-trial">or <a href="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.7/OwnRunner-0.1.7.dmg">download the free 14-day trial</a></p>
       <p class="price-checkout">Checkout is processed by Stripe as merchant of record — card, Apple&nbsp;Pay, Google&nbsp;Pay, or Link, with VAT, sales tax, and receipts handled.</p>
     </div>
 
@@ -293,7 +292,7 @@
       </details>
       <details>
         <summary>Does OwnRunner phone home or collect telemetry?</summary>
-        <p>No telemetry, no analytics, and your source code, build logs, and GitHub App private keys stay on your Mac. OwnRunner makes only the network requests required to work: connecting to GitHub for the accounts and repositories you authorize, checking ownrunner.com for app updates and Linux VM images (downloading releases from GitHub), and — once licensed — checking in weekly with license.ownrunner.com to keep one Mac active per seat. A licensed Mac works up to 14 days offline before pausing until one check-in succeeds.</p>
+        <p>No telemetry, no analytics, and your source code, build logs, and GitHub App private keys stay on your Mac. OwnRunner makes only the network requests required to work: connecting to GitHub for the accounts and repositories you authorize, checking ownrunner.com for app updates and Linux VM images (downloading releases from GitHub), and — once licensed — checking in with license.ownrunner.com on launch, on wake from sleep, and every 30 minutes to keep one Mac active per seat. OwnRunner requires an internet connection to run GitHub Actions and verify an active license; there is no offline grace period beyond the 30-minute check-in window, so execution pauses if the license server cannot be reached and resumes automatically once connected.</p>
       </details>
       <details>
         <summary>What is your refund policy?</summary>
