@@ -25,6 +25,7 @@
   <link rel="icon" href="assets/icon-64.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="assets/icon.png">
   <link rel="stylesheet" href="styles.css">
+  <script defer src="analytics.js"></script>
 </head>
 <body>
 
@@ -63,8 +64,9 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-links">
-      <a href="./">Home</a>
-      <a href="privacy.html">Privacy</a>
+      <a href="./" data-track="nav">Home</a>
+      <a href="privacy.html" data-track="nav">Privacy</a>
+      <button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button>
     </div>
     <p class="footer-copy">© 2026 Graph Knowledge S.R.L.</p>
   </div>

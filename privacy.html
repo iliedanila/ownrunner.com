@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy — OwnRunner</title>
-  <meta name="description" content="Privacy policy for OwnRunner and ownrunner.com: no website cookies or analytics, no app telemetry, and details on Stripe checkout and license check-ins.">
+  <meta name="description" content="Privacy policy for OwnRunner and ownrunner.com: PostHog EU website analytics with cookie consent, one-time anonymous trial check-in, Stripe checkout, and license check-ins.">
   <link rel="canonical" href="https://ownrunner.com/privacy.html">
   <meta property="og:site_name" content="OwnRunner">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Privacy — OwnRunner">
-  <meta property="og:description" content="Privacy policy for OwnRunner and ownrunner.com: no website cookies or analytics, no app telemetry, and details on Stripe checkout and license check-ins.">
+  <meta property="og:description" content="Privacy policy for OwnRunner and ownrunner.com: PostHog EU website analytics with cookie consent, one-time anonymous trial check-in, Stripe checkout, and license check-ins.">
   <meta property="og:url" content="https://ownrunner.com/privacy.html">
   <meta property="og:image" content="https://ownrunner.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -17,7 +17,7 @@
   <meta property="og:image:alt" content="OwnRunner — Local GitHub Actions on Apple Silicon: ephemeral Ubuntu Linux VMs with Docker, native Xcode builds, and sandboxed local AI code reviews.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Privacy — OwnRunner">
-  <meta name="twitter:description" content="Privacy policy for OwnRunner and ownrunner.com: no website cookies or analytics, no app telemetry, and details on Stripe checkout and license check-ins.">
+  <meta name="twitter:description" content="Privacy policy for OwnRunner and ownrunner.com: PostHog EU website analytics with cookie consent, one-time anonymous trial check-in, Stripe checkout, and license check-ins.">
   <meta name="twitter:image" content="https://ownrunner.com/assets/og-image.png">
   <meta name="twitter:image:alt" content="OwnRunner — Local GitHub Actions on Apple Silicon: ephemeral Ubuntu Linux VMs with Docker, native Xcode builds, and sandboxed local AI code reviews.">
   <meta name="theme-color" content="#111318">
@@ -25,6 +25,7 @@
   <link rel="icon" href="assets/icon-64.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="assets/icon.png">
   <link rel="stylesheet" href="styles.css">
+  <script defer src="analytics.js"></script>
 </head>
 <body>
 
@@ -40,18 +41,19 @@
 
 <main class="doc">
   <h1>Privacy</h1>
-  <p class="doc-date">Last updated 19 December 2026</p>
+  <p class="doc-date">Last updated 20 December 2026</p>
 
   <h2>Data controller</h2>
   <p>OwnRunner and ownrunner.com are operated by <strong>Graph Knowledge S.R.L.</strong>, a company registered in Romania (registered office: București, Sectorul 6, Drumul Taberei, Nr. 92, Bl. C7, Scara F, Etaj 1, Ap. 203; trade registry no. J2026051167004; unique registration code (CUI) 55471021), which acts as the data controller for the personal data described below.</p>
 
   <h2>This website</h2>
-  <p>ownrunner.com sets no first-party cookies, loads no third-party scripts, and runs no analytics or ad tracking.</p>
-  <p>When you buy OwnRunner, checkout is handled on Stripe’s hosted checkout page by Stripe, our payments partner and merchant of record. Stripe processes your payment details under <a href="https://stripe.com/privacy">Stripe’s privacy policy</a>; we never see or store your card number. We receive your email address and Stripe order reference so we can create your OwnRunner account and help you later.</p>
+  <p>ownrunner.com uses <a href="https://posthog.com/privacy">PostHog Cloud EU</a> (hosted in the European Union and proxied through license.ownrunner.com) to measure page visits, time on page, section views, button clicks, downloads, and country. Before you accept cookies — or if you click Decline — we set no analytics cookies or browser storage and collect only cookieless aggregate metrics plus country derived at the Cloudflare edge. If you click Accept on the cookie banner, PostHog EU stores a browser identifier to enable session replays, click heatmaps, and returning-visitor attribution; you can change your choice anytime from <strong>Cookie settings</strong> in the footer.</p>
+  <p>Download buttons on ownrunner.com redirect through license.ownrunner.com to GitHub Releases and log the requested version, button placement, referrer, and country. When you buy OwnRunner, checkout is handled on Stripe’s hosted checkout page by Stripe, our payments partner and merchant of record. Stripe processes your payment details under <a href="https://stripe.com/privacy">Stripe’s privacy policy</a>; we never see or store your card number. We receive your email address and Stripe order reference so we can create your OwnRunner account and help you later, and record non-personal purchase confirmation metrics (amount, currency, and billing country — never your email address) in PostHog EU.</p>
 
   <h2>The app</h2>
-  <p>OwnRunner has no telemetry and no analytics. It never sends your source code, repository names, build logs, or GitHub App private keys to our servers. GitHub App private keys are stored locally in your Mac’s device-only Keychain.</p>
-  <p>During the 14-day free trial, OwnRunner does not contact the license server unless you ask to sign in or reset a password. Once licensed, OwnRunner communicates with license.ownrunner.com (hosted on Cloudflare Workers and D1) to let you sign in, reset your password, and check in on launch, on wake from sleep, and every 30 minutes to keep one license seat active on one Mac at a time. That service stores your email address, a salted verifier derived from your client-side password prehash (never a plaintext password), your Stripe order references, scrambled hashes of your Mac’s hardware UUID (never your serial number), license timestamps, and short-lived IP and account timestamps used only for rate limiting. OwnRunner requires an internet connection to run GitHub Actions and verify an active license; there is no offline grace period beyond the 30-minute check-in window, so execution pauses if the license server cannot be reached and resumes automatically once connected.</p>
+  <p>OwnRunner never sends your source code, repository names, build logs, workflow files, or GitHub App private keys to our servers. GitHub App private keys are stored locally in your Mac’s device-only Keychain.</p>
+  <p>During the 14-day free trial, OwnRunner keeps the trial start date and a clock-rollback timestamp in macOS Keychain and checks in once with license.ownrunner.com using only a scrambled SHA-256 hash of your Mac’s hardware UUID (no email address or hardware serial number) to record and synchronize your trial start date and country.</p>
+  <p>Once licensed, OwnRunner communicates with license.ownrunner.com (hosted on Cloudflare Workers and D1) to let you sign in, reset your password, and check in on launch, on wake from sleep, and every 30 minutes to keep one license seat active on one Mac at a time. That service stores your email address, a salted verifier derived from your client-side password prehash (never a plaintext password), your Stripe order references, scrambled hashes of your Mac’s hardware UUID (never your serial number), license and trial timestamps, and short-lived IP and account timestamps used only for rate limiting. When a Mac activates a license, license.ownrunner.com records anonymous trial-to-purchase conversion timing in PostHog EU keyed only by that scrambled hardware hash (never your email address). OwnRunner requires an internet connection to run GitHub Actions and verify an active license; there is no offline grace period beyond the 30-minute check-in window, so execution pauses if the license server cannot be reached and resumes automatically once connected.</p>
   <p>Account setup and password-reset emails are sent from license@ownrunner.com through Resend. App update checks read ownrunner.com/appcast.xml and download releases you approve from GitHub. When you download the prebuilt Linux build image, OwnRunner reads ownrunner.com/linux-image.json and fetches the verified image assets from GitHub Releases.</p>
   <p>Connections to GitHub (Actions Runner Scale Set polling, repository checks, and pull-request reviews), workflow steps running inside your builds, and local AI CLI invocations (Antigravity, Claude Code, or Codex) are your own traffic to the third-party services you authorize and configure.</p>
 
@@ -62,8 +64,9 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-links">
-      <a href="./">Home</a>
-      <a href="terms.html">Terms</a>
+      <a href="./" data-track="nav">Home</a>
+      <a href="terms.html" data-track="nav">Terms</a>
+      <button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button>
     </div>
     <p class="footer-copy">© 2026 Graph Knowledge S.R.L.</p>
   </div>

@@ -9,7 +9,7 @@
   <meta property="og:site_name" content="OwnRunner">
   <meta property="og:type" content="website">
   <meta property="og:title" content="OwnRunner — local GitHub Actions CI &amp; code review for macOS">
-  <meta property="og:description" content="Ephemeral Ubuntu Linux VMs with Docker, native Mac &amp; iOS Xcode builds, and local sandboxed AI code review on Apple Silicon. One-time purchase, zero telemetry.">
+  <meta property="og:description" content="Ephemeral Ubuntu Linux VMs with Docker, native Mac &amp; iOS Xcode builds, and local sandboxed AI code review on Apple Silicon. One-time purchase; code and keys stay on your Mac.">
   <meta property="og:url" content="https://ownrunner.com/">
   <meta property="og:image" content="https://ownrunner.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -17,7 +17,7 @@
   <meta property="og:image:alt" content="OwnRunner — Local GitHub Actions on Apple Silicon: ephemeral Ubuntu Linux VMs with Docker, native Xcode builds, and sandboxed local AI code reviews.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="OwnRunner — local GitHub Actions CI &amp; code review for macOS">
-  <meta name="twitter:description" content="Ephemeral Ubuntu Linux VMs with Docker, native Mac &amp; iOS Xcode builds, and local sandboxed AI code review on Apple Silicon. One-time purchase, zero telemetry.">
+  <meta name="twitter:description" content="Ephemeral Ubuntu Linux VMs with Docker, native Mac &amp; iOS Xcode builds, and local sandboxed AI code review on Apple Silicon. One-time purchase; code and keys stay on your Mac.">
   <meta name="twitter:image" content="https://ownrunner.com/assets/og-image.png">
   <meta name="twitter:image:alt" content="OwnRunner — Local GitHub Actions on Apple Silicon: ephemeral Ubuntu Linux VMs with Docker, native Xcode builds, and sandboxed local AI code reviews.">
   <meta name="theme-color" content="#111318">
@@ -25,6 +25,7 @@
   <link rel="icon" href="assets/icon-64.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="assets/icon.png">
   <link rel="stylesheet" href="styles.css">
+  <script defer src="analytics.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -81,12 +82,12 @@
     OwnRunner
   </a>
   <nav class="topnav" aria-label="Site">
-    <a href="#features">Features</a>
-    <a href="#workflows">Workflows</a>
-    <a href="#safety">Safety</a>
-    <a href="#faq">FAQ</a>
-    <a class="nav-keep" href="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.9/OwnRunner-0.1.9.dmg">Download</a>
-    <a class="nav-keep" href="#pricing">Pricing</a>
+    <a href="#features" data-track="nav">Features</a>
+    <a href="#workflows" data-track="nav">Workflows</a>
+    <a href="#safety" data-track="nav">Safety</a>
+    <a href="#faq" data-track="nav">FAQ</a>
+    <a class="nav-keep" href="https://license.ownrunner.com/download/0.1.10?src=nav" data-track="download" data-source="nav" data-version="0.1.10">Download</a>
+    <a class="nav-keep" href="#pricing" data-track="nav">Pricing</a>
   </nav>
 </header>
 
@@ -103,8 +104,8 @@
       read-only AI pull-request code reviews using your existing CLI subscriptions.
     </p>
     <div class="hero-ctas">
-      <a class="btn btn--primary" href="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.9/OwnRunner-0.1.9.dmg">Download free 14-day trial</a>
-      <a class="btn btn--ghost" href="#pricing">€49 EUR once — see pricing</a>
+      <a class="btn btn--primary" href="https://license.ownrunner.com/download/0.1.10?src=hero" data-track="download" data-source="hero" data-version="0.1.10">Download free 14-day trial</a>
+      <a class="btn btn--ghost" href="#pricing" data-track="cta" data-source="hero">€49 EUR once — see pricing</a>
     </div>
     <p class="hero-fine">14-day free trial, full app · One-time purchase · No subscription</p>
   </div>
@@ -255,7 +256,7 @@
       </li>
       <li>
         <span class="tick" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
-        <span><strong>Verified downloads, zero telemetry.</strong> OwnRunner is Developer ID signed and Apple notarized. The prebuilt Ubuntu 24.04 VM image downloads over strict HTTPS and verifies SHA-256 checksums before installation.</span>
+        <span><strong>Verified downloads, code stays local.</strong> OwnRunner is Developer ID signed and Apple notarized. The prebuilt Ubuntu 24.04 VM image downloads over strict HTTPS and verifies SHA-256 checksums before installation, and your source code, repository names, and build logs never leave your Mac.</span>
       </li>
     </ul>
   </div>
@@ -301,8 +302,8 @@
         <li>Active on one Mac at a time — moves with you self-serve</li>
         <li>Every update included, no subscription</li>
       </ul>
-      <a class="btn btn--primary" href="https://buy.stripe.com/00wdRb7VK2i35S6a6O1Jm00" rel="noopener">Buy OwnRunner — €49</a>
-      <p class="price-trial">or <a href="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.9/OwnRunner-0.1.9.dmg">download the free 14-day trial</a></p>
+      <a class="btn btn--primary" href="https://buy.stripe.com/00wdRb7VK2i35S6a6O1Jm00" rel="noopener" data-track="buy" data-source="pricing">Buy OwnRunner — €49</a>
+      <p class="price-trial">or <a href="https://license.ownrunner.com/download/0.1.10?src=pricing" data-track="download" data-source="pricing" data-version="0.1.10">download the free 14-day trial</a></p>
       <p class="price-checkout">Checkout is processed by Stripe as merchant of record — card, Apple&nbsp;Pay, Google&nbsp;Pay, or Link, with VAT, sales tax, and receipts handled.</p>
     </div>
 
@@ -346,8 +347,8 @@
         <p>Each license is active on one Mac at a time. Moving is self-serve: install OwnRunner on the new Mac and sign in with your email and password, and the previous Mac steps aside on its next check-in. Buying again with the same email adds another active Mac seat to your account.</p>
       </details>
       <details>
-        <summary>Does OwnRunner phone home or collect telemetry?</summary>
-        <p>No telemetry, no analytics, and your source code, build logs, and GitHub App private keys stay on your Mac. OwnRunner makes only the network requests required to work: connecting to GitHub for the accounts and repositories you authorize, checking ownrunner.com for app updates and Linux VM images (downloading releases from GitHub), and — once licensed — checking in with license.ownrunner.com on launch, on wake from sleep, and every 30 minutes to keep one Mac active per seat. OwnRunner requires an internet connection to run GitHub Actions and verify an active license; there is no offline grace period beyond the 30-minute check-in window, so execution pauses if the license server cannot be reached and resumes automatically once connected.</p>
+        <summary>What data leaves my Mac?</summary>
+        <p>Your source code, repository names, build logs, and GitHub App private keys stay on your Mac. OwnRunner makes only the network requests required to run and license the app: connecting to GitHub for the accounts and repositories you authorize, checking ownrunner.com for app updates and Linux VM images (downloading releases from GitHub), checking in once during a free trial with license.ownrunner.com using only a scrambled SHA-256 hash of your Mac’s hardware UUID (no email or serial number) to anchor the 14-day trial window, and — once licensed — checking in with license.ownrunner.com on launch, on wake from sleep, and every 30 minutes to keep one Mac active per seat. OwnRunner requires an internet connection to run GitHub Actions and verify an active license; there is no offline grace period beyond the 30-minute check-in window, so execution pauses if the license server cannot be reached and resumes automatically once connected.</p>
       </details>
     </div>
   </div>
@@ -362,9 +363,10 @@
       OwnRunner
     </a>
     <div class="footer-links">
-      <a href="mailto:support@ownrunner.com">support@ownrunner.com</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
+      <a href="mailto:support@ownrunner.com" data-track="contact" data-source="footer">support@ownrunner.com</a>
+      <a href="privacy.html" data-track="nav">Privacy</a>
+      <a href="terms.html" data-track="nav">Terms</a>
+      <button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button>
     </div>
     <p class="footer-copy">© 2026 Graph Knowledge S.R.L. OwnRunner is a proprietary application. Third-party notices for Sparkle, the Kata Containers Linux kernel, and GitHub Actions Runner are included inside the app.</p>
   </div>

@@ -655,8 +655,15 @@ h2 {
   align-items: baseline;
   justify-content: space-between;
 }
-.footer a { color: var(--blue-dark); text-decoration: none; }
-.footer a:hover { text-decoration: underline; }
+.footer a, .footer-link-btn { color: var(--blue-dark); text-decoration: none; }
+.footer a:hover, .footer-link-btn:hover { text-decoration: underline; }
+.footer-link-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
 .footer-links {
   display: flex;
   flex-wrap: wrap;
@@ -694,6 +701,72 @@ h2 {
   .btn, .faq summary::before, .showcase-pill, .card { transition: none; }
 }
 
+/* ---------- cookie consent bar ---------- */
+
+.consent-bar {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 40;
+  max-width: min(26rem, calc(100vw - 2.5rem));
+  background: rgba(17, 19, 24, 0.96);
+  color: var(--mist);
+  border: 1px solid rgba(147, 197, 253, 0.24);
+  border-radius: 14px;
+  box-shadow: 0 18px 44px rgba(4, 8, 16, 0.42);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding: 1rem 1.15rem;
+}
+.consent-bar[hidden] { display: none; }
+.consent-bar__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+.consent-bar__text {
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--mist-soft);
+}
+.consent-bar__text a {
+  color: var(--blue-dark);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.consent-bar__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.55rem;
+}
+.consent-btn {
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.46rem 0.9rem;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+.consent-btn--decline {
+  background: transparent;
+  color: var(--mist);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+.consent-btn--decline:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+.consent-btn--accept {
+  background: var(--blue);
+  color: #ffffff;
+  border-color: var(--blue-deep);
+}
+.consent-btn--accept:hover {
+  background: var(--blue-deep);
+}
+
 /* ---------- responsive ---------- */
 
 @media (max-width: 1180px) {
@@ -713,4 +786,10 @@ h2 {
   .topbar { gap: 1rem; padding: 0.8rem 1.15rem; }
   .band { padding: 3.4rem 1.15rem; }
   .price-card { padding: 1.85rem 1.4rem 1.7rem; }
+  .consent-bar {
+    left: 0.85rem;
+    right: 0.85rem;
+    bottom: 0.85rem;
+    max-width: none;
+  }
 }
