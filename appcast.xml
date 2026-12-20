@@ -3,19 +3,18 @@
     <channel>
         <title>OwnRunner</title>
         <item>
-            <title>0.1.9</title>
-            <pubDate>Sun, 20 Dec 2026 20:20:34 +0200</pubDate>
-            <sparkle:version>0.1.9</sparkle:version>
-            <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
+            <title>0.1.10</title>
+            <pubDate>Sun, 20 Dec 2026 23:42:09 +0200</pubDate>
+            <sparkle:version>0.1.10</sparkle:version>
+            <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new in OwnRunner 0.1.9
+            <description sparkle:format="markdown"><![CDATA[## What's new in OwnRunner 0.1.10
 
-- **Cleaner layouts in Light and Dark Mode:** Unclipped section headers at compact and default window sizes, equalized Machine cards, flattened repository settings without nested boxes, clearer uninstalled AI tool badges, deduplicated Menu Bar notices, and dark-mode styling on GitHub connection browser pages.
-- **Smoother setup and wake check-ins:** Closing the final Welcome step now starts listening automatically, and waking from sleep retries briefly while Wi-Fi reconnects before pausing for an offline license check.
-- **Faster live logs and quieter idle presence:** Streaming build logs update incrementally without redrawing unrelated screens, Menu Bar opens avoid main-thread tool rescans, idle pull-request and license wakeups drop substantially, quit and sleep teardown is bounded, and container cache downloads stream directly through disk.
+- **Account-free trial synchronization:** Your 14-day free trial still starts immediately without an account or credit card, works offline on first launch, and now syncs once with `license.ownrunner.com` using only a scrambled SHA-256 hash of your Mac's hardware UUID (no email or serial number) to anchor your trial start date.
+- **Wake and activation reliability:** Waking from sleep while an initial trial sync is in progress now retries cleanly, and signing in with a paid license forwards your local trial start timestamp seamlessly.
 ]]></description>
-            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.9/OwnRunner-0.1.9.dmg" length="6054389" type="application/octet-stream" sparkle:edSignature="ePEnZK1jZO2ttbgZPrH/FdI3jGOzOS4Q92apS3Cc60/3qqVC37nOzbm+dwiQb79bz30N9f78vPKezyTl2W+OCw=="/>
+            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.10/OwnRunner-0.1.10.dmg" length="6066174" type="application/octet-stream" sparkle:edSignature="YCtW5E1Yy2HII8352kH1BpEoWv26l/t07IDpkfk6wa1g16aZw7gH4HDxM5FV8SUto1RT8CqlzTgMQ8gq1SVRDw=="/>
         </item>
     </channel>
 </rss>
