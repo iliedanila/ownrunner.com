@@ -3,18 +3,18 @@
     <channel>
         <title>OwnRunner</title>
         <item>
-            <title>0.1.10</title>
-            <pubDate>Sun, 20 Dec 2026 23:42:09 +0200</pubDate>
-            <sparkle:version>0.1.10</sparkle:version>
-            <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+            <title>0.1.11</title>
+            <pubDate>Mon, 21 Dec 2026 10:37:00 +0200</pubDate>
+            <sparkle:version>0.1.11</sparkle:version>
+            <sparkle:shortVersionString>0.1.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new in OwnRunner 0.1.10
+            <description sparkle:format="markdown"><![CDATA[## What's new in OwnRunner 0.1.11
 
-- **Account-free trial synchronization:** Your 14-day free trial still starts immediately without an account or credit card, works offline on first launch, and now syncs once with `license.ownrunner.com` using only a scrambled SHA-256 hash of your Mac's hardware UUID (no email or serial number) to anchor your trial start date.
-- **Wake and activation reliability:** Waking from sleep while an initial trial sync is in progress now retries cleanly, and signing in with a paid license forwards your local trial start timestamp seamlessly.
+- **Immediate cancellation when disabling AI review models:** Unchecking individual review models in **Repositories** now cancels any running or queued tasks for those models right away while letting the models you leave enabled finish normally.
+- **Clean re-enabling on the same commit:** Re-enabling a previously unchecked model later still picks up and reviews the same pull-request commit instead of skipping it.
 ]]></description>
-            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.10/OwnRunner-0.1.10.dmg" length="6066174" type="application/octet-stream" sparkle:edSignature="YCtW5E1Yy2HII8352kH1BpEoWv26l/t07IDpkfk6wa1g16aZw7gH4HDxM5FV8SUto1RT8CqlzTgMQ8gq1SVRDw=="/>
+            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.11/OwnRunner-0.1.11.dmg" length="6095860" type="application/octet-stream" sparkle:edSignature="uj27cN1JQfbRemhoIxEX1bwy5BulfnLyr2L/0EZaMe7ogk80R5jNYtAQjv9JDkfSXOEEUs376owhQVvdJniCDQ=="/>
         </item>
     </channel>
 </rss>
