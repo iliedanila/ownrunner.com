@@ -3,18 +3,23 @@
     <channel>
         <title>OwnRunner</title>
         <item>
-            <title>0.1.11</title>
-            <pubDate>Mon, 21 Dec 2026 10:37:00 +0200</pubDate>
-            <sparkle:version>0.1.11</sparkle:version>
-            <sparkle:shortVersionString>0.1.11</sparkle:shortVersionString>
+            <title>0.1.13</title>
+            <pubDate>Wed, 30 Dec 2026 02:10:51 +0200</pubDate>
+            <sparkle:version>0.1.13</sparkle:version>
+            <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new in OwnRunner 0.1.11
+            <description sparkle:format="markdown"><![CDATA[## What's new in OwnRunner 0.1.13
 
-- **Immediate cancellation when disabling AI review models:** Unchecking individual review models in **Repositories** now cancels any running or queued tasks for those models right away while letting the models you leave enabled finish normally.
-- **Clean re-enabling on the same commit:** Re-enabling a previously unchecked model later still picks up and reviews the same pull-request commit instead of skipping it.
+Review logs are easier to read. Activity, Pull Requests and the menu bar show progress and file excerpts in the normal text color. If a review fails, the status turns red.
+
+Activity now shows how many GitHub Actions minutes your Mac has handled. Open Details for totals by repository and an estimate of what you saved beyond the GitHub Pro allowance. Public repositories count toward minutes only.
+
+Workflows that run on GitHub no longer trigger a setup warning. In Repositories, choose Review Options to preview a move to your Mac or keep the workflows on GitHub.
+
+When a macOS job finishes or gets cancelled, OwnRunner now checks for and stops leftover processes tied to that job’s workspace.
 ]]></description>
-            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.11/OwnRunner-0.1.11.dmg" length="6095860" type="application/octet-stream" sparkle:edSignature="uj27cN1JQfbRemhoIxEX1bwy5BulfnLyr2L/0EZaMe7ogk80R5jNYtAQjv9JDkfSXOEEUs376owhQVvdJniCDQ=="/>
+            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.13/OwnRunner-0.1.13.dmg" length="6217355" type="application/octet-stream" sparkle:edSignature="90S0QJH7/iVm8ZNnpAGeC8GxtZyworA1D2EIQgr6IvyJYeo0/tCqh7xKBT2s34n2RHB8trqZe0pzHYoYc0jmDw=="/>
         </item>
     </channel>
 </rss>
