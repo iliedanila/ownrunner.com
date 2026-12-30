@@ -3,23 +3,19 @@
     <channel>
         <title>OwnRunner</title>
         <item>
-            <title>0.1.13</title>
-            <pubDate>Wed, 30 Dec 2026 02:10:51 +0200</pubDate>
-            <sparkle:version>0.1.13</sparkle:version>
-            <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
+            <title>0.1.14</title>
+            <pubDate>Thu, 31 Dec 2026 00:25:56 +0200</pubDate>
+            <sparkle:version>0.1.14</sparkle:version>
+            <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new in OwnRunner 0.1.13
+            <description sparkle:format="markdown"><![CDATA[## What's new in OwnRunner 0.1.14
 
-Review logs are easier to read. Activity, Pull Requests and the menu bar show progress and file excerpts in the normal text color. If a review fails, the status turns red.
+This update fixes macOS jobs that got stuck in "Set up job". With 0.1.13, a macOS job could wait there until it reached its time limit.
 
-Activity now shows how many GitHub Actions minutes your Mac has handled. Open Details for totals by repository and an estimate of what you saved beyond the GitHub Pro allowance. Public repositories count toward minutes only.
-
-Workflows that run on GitHub no longer trigger a setup warning. In Repositories, choose Review Options to preview a move to your Mac or keep the workflows on GitHub.
-
-When a macOS job finishes or gets cancelled, OwnRunner now checks for and stops leftover processes tied to that job’s workspace.
+If you run macOS jobs on your Mac, please update, then re-run any job that got stuck. Linux jobs were not affected.
 ]]></description>
-            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.13/OwnRunner-0.1.13.dmg" length="6217355" type="application/octet-stream" sparkle:edSignature="90S0QJH7/iVm8ZNnpAGeC8GxtZyworA1D2EIQgr6IvyJYeo0/tCqh7xKBT2s34n2RHB8trqZe0pzHYoYc0jmDw=="/>
+            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.14/OwnRunner-0.1.14.dmg" length="6217278" type="application/octet-stream" sparkle:edSignature="emAtFJawv3HQ9OaYwXjrpoNDSktlxsgZOHF7vJgmQRA5e1WaH1t0JoYzzc0VbzFLofjsG4qqSj0nPhZLHagtAg=="/>
         </item>
     </channel>
 </rss>
