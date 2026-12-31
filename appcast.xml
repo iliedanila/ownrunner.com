@@ -3,19 +3,19 @@
     <channel>
         <title>OwnRunner</title>
         <item>
-            <title>0.1.14</title>
-            <pubDate>Thu, 31 Dec 2026 00:25:56 +0200</pubDate>
-            <sparkle:version>0.1.14</sparkle:version>
-            <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
+            <title>0.1.15</title>
+            <pubDate>Thu, 31 Dec 2026 07:51:21 +0200</pubDate>
+            <sparkle:version>0.1.15</sparkle:version>
+            <sparkle:shortVersionString>0.1.15</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What's new in OwnRunner 0.1.14
+            <description sparkle:format="markdown"><![CDATA[## What's new in OwnRunner 0.1.15
 
-This update fixes macOS jobs that got stuck in "Set up job". With 0.1.13, a macOS job could wait there until it reached its time limit.
+Built-in AI code reviews now run in parallel across all enabled reviewers and open pull requests without waiting in a two-review queue or competing with Linux and macOS CI jobs for VM memory and CPU. The sidebar and menu bar now show how many reviews are currently running instead of a fixed two-slot limit.
 
-If you run macOS jobs on your Mac, please update, then re-run any job that got stuck. Linux jobs were not affected.
+When a code review fails with long CLI output, the GitHub check now shows the CLI's own error message instead of cutting off after startup settings.
 ]]></description>
-            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.14/OwnRunner-0.1.14.dmg" length="6217278" type="application/octet-stream" sparkle:edSignature="emAtFJawv3HQ9OaYwXjrpoNDSktlxsgZOHF7vJgmQRA5e1WaH1t0JoYzzc0VbzFLofjsG4qqSj0nPhZLHagtAg=="/>
+            <enclosure url="https://github.com/iliedanila/ownrunner.com/releases/download/v0.1.15/OwnRunner-0.1.15.dmg" length="6220530" type="application/octet-stream" sparkle:edSignature="LFZm+/eorCKJk4w0Yid08qB1XgC7yZ5jgovsoPVkvVJ8O3oio4NCvV9rQXOYaObP33S0KKO80zwUfPiPxoZ/BA=="/>
         </item>
     </channel>
 </rss>
